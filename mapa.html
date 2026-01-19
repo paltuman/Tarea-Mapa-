@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa Conceptual Educación Superior OEI</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, p {
+    text-align: center;
+    color: #1f3c88;
+}
+
+/* CONTENEDOR GENERAL */
+.mapa {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NIVELES */
+.nivel {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 35px 0;
+    flex-wrap: wrap;
+}
+
+/* CAJAS */
+.caja {
+    background: white;
+    border: 2px solid #1f3c88;
+    border-radius: 12px;
+    padding: 15px;
+    width: 270px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.caja h3 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #1f3c88;
+}
+
+/* CENTRAL */
+.central {
+    background-color: #1f3c88;
+    color: white;
+    text-align: center;
+}
+
+.central h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+/* FLECHAS */
+svg {
+    width: 100%;
+    height: 100px;
+}
+
+line {
+    stroke: #1f3c88;
+    stroke-width: 2;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    svg {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Evolución de la Educación Superior en Iberoamérica</h1>
+<p><strong>OEI – Diagnóstico de la Educación Superior (2019) | Capítulo 2</strong></p>
+
+<div class="mapa">
+
+    <!-- NIVEL 1 -->
+    <div class="nivel">
+        <div class="caja central">
+            <h2>Educación Superior<br>en Iberoamérica</h2>
+            <p>Proceso de crecimiento, expansión y transformación del sistema universitario.</p>
+        </div>
+    </div>
+
+    <!-- FLECHAS 1 -->
+    <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <defs>
+            <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+                <path d="M0,0 L9,3 L0,6 Z" fill="#1f3c88"/>
+            </marker>
+        </defs>
+        <line x1="600" y1="0" x2="200" y2="100" marker-end="url(#arrow)"/>
+        <line x1="600" y1="0" x2="600" y2="100" marker-end="url(#arrow)"/>
+        <line x1="600" y1="0" x2="1000" y2="100" marker-end="url(#arrow)"/>
+    </svg>
+
+    <!-- NIVEL 2 -->
+    <div class="nivel">
+        <div class="caja">
+            <h3>1. Universidades iberoamericanas</h3>
+            <ul>
+                <li>Aumento del número de universidades.</li>
+                <li>Crecimiento de instituciones privadas.</li>
+                <li>Diferencias entre países en tamaño y oferta.</li>
+                <li>Necesidad de asegurar calidad educativa.</li>
+            </ul>
+        </div>
+
+        <div class="caja">
+            <h3>2. Estudiantes en educación superior</h3>
+            <ul>
+                <li>Más jóvenes acceden a la universidad.</li>
+                <li>Ingreso de sectores antes excluidos.</li>
+                <li>Persisten dificultades económicas.</li>
+                <li>Problemas de abandono de estudios.</li>
+            </ul>
+        </div>
+
+        <div class="caja">
+            <h3>3. Evolución de los egresados</h3>
+            <ul>
+                <li>Cada año se gradúan más estudiantes.</li>
+                <li>Mayor preparación profesional.</li>
+                <li>No todos logran empleo acorde a su formación.</li>
+                <li>Diferencias según carrera y país.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- FLECHAS 2 -->
+    <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <line x1="200" y1="0" x2="200" y2="100" marker-end="url(#arrow)"/>
+        <line x1="600" y1="0" x2="600" y2="100" marker-end="url(#arrow)"/>
+        <line x1="1000" y1="0" x2="1000" y2="100" marker-end="url(#arrow)"/>
+    </svg>
+
+    <!-- NIVEL 3 -->
+    <div class="nivel">
+        <div class="caja">
+            <h3>4. Personal docente e investigador</h3>
+            <ul>
+                <li>Más docentes trabajan en universidades.</li>
+                <li>Mejora en la formación académica.</li>
+                <li>La investigación crece de forma desigual.</li>
+                <li>Limitaciones de recursos y estabilidad laboral.</li>
+            </ul>
+        </div>
+
+        <div class="caja">
+            <h3>5. Participación de la mujer</h3>
+            <ul>
+                <li>Las mujeres acceden más a la universidad.</li>
+                <li>Mayor presencia en muchas carreras.</li>
+                <li>Menor participación en cargos directivos.</li>
+                <li>Desigualdad en áreas científicas.</li>
+            </ul>
+        </div>
+
+        <div class="caja">
+            <h3>6. Educación y renta</h3>
+            <ul>
+                <li>Estudiar más aumenta los ingresos.</li>
+                <li>Mejores oportunidades laborales.</li>
+                <li>Mayor estabilidad económica.</li>
+                <li>Favorece la movilidad social.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- FLECHA FINAL -->
+    <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+        <line x1="600" y1="0" x2="600" y2="100" marker-end="url(#arrow)"/>
+    </svg>
+
+    <!-- NIVEL 4 -->
+    <div class="nivel">
+        <div class="caja">
+            <h3>7. Gasto y fuentes de financiación</h3>
+            <ul>
+                <li>El Estado y las familias financian la educación.</li>
+                <li>Algunos países invierten más que otros.</li>
+                <li>Mayor inversión mejora acceso y calidad.</li>
+                <li>Desafío de sostener el sistema a largo plazo.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
